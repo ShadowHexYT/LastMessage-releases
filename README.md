@@ -1,18 +1,28 @@
 # Last Message
 
-Leave something behind for the people you love: letters (typed or handwritten), photos, videos, your voice, saved texts, life-story answers, songs, recipes, traditions, heirlooms, and the days worth remembering. Keep a time capsule for a pet too.
+Leave letters, photos, videos and voice recordings for the people you love. Keep family recipes, traditions and the stories behind an heirloom. You can also make a separate time capsule for a pet.
 
-- Write to each person on their own, with milestone letters that open on their 18th birthday or their wedding day.
-- Seal a copy into a `.lastmessage` file and send it now. It only opens with an unlock phrase you give to someone you trust.
-- Everything stays on your phone. No account, no server.
+**Nothing in Last Message is legally binding.** Wishes are personal requests. Last Message cannot replace a will.
 
-**Not a legal document.** Nothing in Last Message is legally binding. Wishes are personal requests, not a will.
+## Install on Android
 
-## Download
+[Download Last Message 0.4.0 for Android ARM64](https://github.com/ShadowHexYT/LastMessage-releases/releases/download/v0.4.0/LastMessage-0.4.0.apk) or [read the release notes](https://github.com/ShadowHexYT/LastMessage-releases/releases/tag/v0.4.0).
 
-Downloads are on the [Releases](../../releases) page. The app is in early testing.
+This is a test build for 64-bit ARM phones. Open the APK on your phone and follow the Android prompts. If you have an earlier build, save a sealed backup and keep its phrase somewhere safe before updating. Install over your current copy to keep your data. Uninstalling removes local data.
 
-| Phone | Status |
-| --- | --- |
-| Android | APK on the Releases page (allow installing from your browser or Files app) |
-| iPhone | Coming later (App Store / TestFlight) |
+An iPhone build is not available yet.
+
+## Write and share a capsule
+
+1. Add a letter, a photo or a recording. Choose who can see it and when it should open. A birthday or a family milestone can give you a place to start.
+2. Review what will go into the copy. A person's copy includes the keepsakes you chose for them and those you addressed to everyone. **Full capsule** includes letters for every recipient.
+3. Save the unlock phrase and send the sealed `.lastmessage` file. Give the phrase to a trusted keeper separately. With two keepers, both parts of the phrase are required.
+4. To read a file, choose **I received a file**, accept the notice and enter the phrase. You can read it without making a capsule of your own.
+
+## What stays private
+
+Your capsules live on your phone. There is no account or automatic delivery service. Keep a sealed backup and store its phrase separately. A lost phrase cannot be recovered.
+
+Starting with 0.4.0, new `.lastmessage` and `.lmtogether` copies leave out private notes from People and the family tree. Personal `.lmbackup` files keep those notes. **Files created with earlier versions may still contain private notes.** Create a fresh copy before sharing again. Updating the app cannot change a file someone already has.
+
+The sender, recipient, title and optional hint can be read before a file is unlocked. Opening dates are honored by the reader inside the app. They do not add a separate layer of encryption.
