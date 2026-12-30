@@ -3,26 +3,26 @@
   "id": "lastmessage",
   "name": "Last Message",
   "type": "website",
-  "description": "Leave letters, photos and recordings for loved ones, or keep a pet’s time capsule. Nothing in Last Message is legally binding. Download the Android ARM64 prerelease.",
+  "description": "Keep letters, photos, and recordings together for each person. Review their copy before sealing it. Nothing in Last Message is legally binding. Android ARM64 prerelease.",
   "author": "Hunter",
   "url": "https://github.com/ShadowHexYT/LastMessage-releases/releases",
   "icon": "icon.png",
   "features": [
     {
-      "title": "Write to one person",
-      "text": "Choose who a letter is for and when it should open, from a birthday to a wedding day."
+      "title": "By recipient",
+      "text": "Open a person’s folder to write to them or find your letters. The Everyone folder holds keepsakes included in every copy."
     },
     {
-      "title": "Save a familiar voice",
-      "text": "Record a story, import a voicemail or pair a favorite photo with a memory."
+      "title": "Preview a letter",
+      "text": "Read a draft before saving it. Add a recording, a photo, or a handwritten page and choose when the letter opens."
     },
     {
       "title": "Remember family traditions",
-      "text": "Keep recipes, the stories behind heirlooms and dates worth remembering. Give each pet a capsule of their own."
+      "text": "Browse recipes, family stories, and important dates. Keep a separate time capsule for each pet."
     },
     {
-      "title": "Share a sealed copy",
-      "text": "Review what each person will receive, then send the file and leave the unlock phrase with a trusted keeper."
+      "title": "Review a sealed copy",
+      "text": "Check what one person will receive before you seal the file. Give the unlock phrase to a trusted keeper separately."
     }
   ]
 }
