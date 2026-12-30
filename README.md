@@ -6,7 +6,7 @@ Leave letters, photos, videos and voice recordings for the people you love. Keep
 
 ## Install on Android
 
-[Download Last Message 0.5.0 for Android ARM64](https://github.com/ShadowHexYT/LastMessage-releases/releases/download/v0.5.0/LastMessage-0.5.0.apk) or [read the release notes](https://github.com/ShadowHexYT/LastMessage-releases/releases/tag/v0.5.0).
+[Download Last Message 0.5.1 for Android ARM64](https://github.com/ShadowHexYT/LastMessage-releases/releases/download/v0.5.1/LastMessage-0.5.1.apk) or [read the release notes](https://github.com/ShadowHexYT/LastMessage-releases/releases/tag/v0.5.1).
 
 This Android 7.0+ test build for 64-bit ARM phones uses the same Android debug certificate as 0.4.0. Open the APK on your phone and follow the Android prompts. If you have an earlier build, save a sealed backup and keep its phrase somewhere safe before updating. Install over your current copy to keep your data. Uninstalling removes local data.
 
